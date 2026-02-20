@@ -23,6 +23,10 @@ The system must remain runnable on the main branch.
 
 ---
 
+## Gantt Chart
+
+<img width="1089" height="590" alt="Sprint 1 Gantt Chart - Urbanova" src="https://github.com/user-attachments/assets/6a1bbbf5-a63a-4bf2-b188-3548e8ef201d" />
+
 ## Role Allocation
 
 - Scrum Master: Li
