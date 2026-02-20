@@ -10,20 +10,20 @@
 
 # Sprint 1 – Planning Meeting
 
-Date: 20 February 2026
-Time: 15:00 – 16:00
-Location: Online (Microsoft Teams)
-Meeting Type: Sprint Planning Meeting
+* Date: 20 February 2026
+* Time: 15:00 – 16:00
+* Location: Online (Microsoft Teams)
+* Meeting Type: Sprint Planning Meeting
 
 ---
 
 ## 1. Attendance
 
-Li (Scrum Master)
-Zhu (Lead Developer)
-Hou (Backend Developer)
-Yan (Frontend Developer)
-Cao (Testing & Documentation)
+* Li (Scrum Master)
+* Zhu (Lead Developer)
+* Hou (Backend Developer)
+* Yan (Frontend Developer)
+* Cao (Testing & Documentation)
 
 All team members were present.
 
