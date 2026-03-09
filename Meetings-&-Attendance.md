@@ -5,12 +5,13 @@
 | Date | Meeting Type | Attendees | Key Decisions | Action Items |
 |------|--------------|-----------|---------------|--------------|
 | 17 Feb 2026 | Sprint Planning | Li, Zhu, Hou, Yan, Cao | Confirmed tech stack (Spring Boot + MySQL + Vue3); Selected Sprint 1 backlog (ID1, ID4, ID5, ID12); Adopted feature branch workflow; Appointed Zhu as merge lead | Zhu: Setup project; Hou: Start ID1 API; Yan: Design UI; Cao: Draft testing strategy; Li: Create milestone & issues |
+| 9 Mar 2026 | Sprint 1 Mid-Sprint Review | Li, Zhu, Hou, Yan, Cao | Core Sprint 1 features (ID1, ID4, ID5, ID12) largely completed; focus shifted to refining booking CRUD and backend–frontend integration; additional work identified for ID8, ID11, ID17 | Hou: implement booking query/update APIs & scooter query API; Yan: improve booking UI & dynamic scooter IDs; Cao: test bug fixes and new features; Zhu: review PRs & ensure integration stability; Li: update wiki & track sprint progress |
 
 ---
 
 # Sprint 1 – Planning Meeting
 
-* Date: 20 February 2026
+* Date: 17 February 2026
 * Time: 15:00 – 16:00
 * Location: Online (Microsoft Teams)
 * Meeting Type: Sprint Planning Meeting
@@ -170,5 +171,153 @@ Li – Create milestone, issues, and wiki pages
 
 ## 10. Next Meeting
 
-Date: 25 February 2026
+Date: 9 March 2026
 Purpose: Progress review and integration discussion
+
+
+---
+
+# Sprint 1 – Mid-Sprint Progress Meeting
+
+* Date: 9 March 2026
+* Time: 15:00 – 16:00
+* Location: Online (Microsoft Teams)
+* Meeting Type: Sprint 1 Mid-Sprint Review
+
+---
+
+## 1. Attendance
+
+* Li (Scrum Master)
+* Zhu (Lead Developer)
+* Hou (Backend Developer)
+* Yan (Frontend Developer)
+* Cao (Testing & Documentation)
+
+All team members were present.
+
+---
+
+## 2. Meeting Objectives
+
+The objectives of this meeting were:
+
+1. Review the development progress of Sprint 1
+2. Identify remaining tasks and improvements
+3. Clarify responsibilities for the next development phase
+4. Ensure all work continues to follow the Git workflow and backlog plan
+
+---
+
+## 3. Sprint 1 Development Progress
+
+The acceptance deadline for Sprint 1 is **Week 5**.
+
+The team confirmed that the four core features selected in the Sprint Planning Meeting have been **largely implemented**:
+
+ID1 – User registration & login  
+ID4 – View hire options and cost  
+ID5 – Book an e-scooter  
+ID12 – Cancel booking  
+
+These features have established the **basic booking workflow of the system**.
+
+At this stage, the focus of Sprint 1 has shifted from basic implementation to **refining and improving existing functionality**, fixing bugs, and improving system integration.
+
+The remaining work in Sprint 1 mainly focuses on:
+
+- improving booking-related CRUD functionality (**ID5, ID8, ID11, ID12**)
+- fixing existing bugs
+- improving frontend–backend interaction (**ID17**)
+
+These improvements correspond mainly to backlog items **ID5, ID8, ID11, ID12 and ID17**.
+
+---
+
+## 4. Frontend Progress and Remaining Tasks
+
+Yan reported that the frontend implementation is mostly complete for the basic workflow, and the next stage will focus on refinement and improvements.
+
+Planned improvements include:
+
+- Change the registration page field from **Name** to **Username**.
+- Retrieve scooter IDs dynamically from the backend instead of using hardcoded values (**ID17**).
+- Improve the **My Bookings** page so users can retrieve and manage their booking records (**ID5, ID8, ID11, ID12**).
+- Add login verification for pages that require authentication.
+- Prevent logged-in users from accessing the registration page again and redirect them to the homepage.
+- Improve login error handling so incorrect passwords only clear the password field without refreshing the page.
+
+---
+
+## 5. Backend Progress and Remaining Tasks
+
+Hou reported that the backend APIs for the basic booking workflow have been implemented.
+
+The remaining backend tasks include:
+
+- Implement an API to **retrieve user booking records** (**ID8**).
+- Implement an API to **modify existing bookings** (**ID11**).
+- Implement a **scooter controller** and an API to retrieve scooter IDs by status (**ID17**).
+
+These APIs will support improved booking management and frontend integration.
+
+---
+
+## 6. Testing Progress
+
+Cao reported that initial functional testing has begun.
+
+Testing work will focus on:
+
+- verifying that previously reported bugs have been fixed
+- testing newly added APIs and frontend features
+- ensuring the booking workflow works correctly end-to-end
+
+Any newly discovered issues will be recorded using **GitHub Issues**.
+
+---
+
+## 7. Code Review and Integration
+
+Zhu confirmed that the repository structure and development workflow are functioning as expected.
+
+Responsibilities include:
+
+- reviewing pull requests submitted by developers
+- managing branch merges
+- ensuring the **main branch remains stable and runnable**
+- identifying potential problems or improvements in the implementation
+
+All developers were reminded to continue using **feature branches and pull requests**.
+
+---
+
+## 8. Scrum Master Coordination
+
+Li confirmed that the Sprint 1 workflow is being followed.
+
+Responsibilities include:
+
+- tracking Sprint progress
+- updating wiki documentation
+- ensuring tasks remain aligned with backlog items
+- coordinating communication between frontend and backend development
+
+---
+
+## 9. Action Items
+
+Hou – Implement booking query API, booking update API, and scooter query API  
+Yan – Improve UI and integrate backend APIs  
+Cao – Verify bug fixes and test newly added features  
+Zhu – Review pull requests and ensure integration stability  
+Li – Update wiki records and track sprint progress
+
+---
+
+## 10. Next Meeting
+
+Date: 16 March 2026  
+
+Purpose: Review Sprint 1 completion progress and prepare for Sprint 1 acceptance.
+
