@@ -6,14 +6,14 @@
 |------|--------------|-----------|---------------|--------------|
 | 17 Feb 2026 | Sprint Planning | Li, Zhu, Hou, Yan, Cao | Confirmed tech stack (Spring Boot + MySQL + Vue3); Selected Sprint 1 backlog (ID1, ID4, ID5, ID12); Adopted feature branch workflow; Appointed Zhu as merge lead | Zhu: Setup project; Hou: Start ID1 API; Yan: Design UI; Cao: Draft testing strategy; Li: Create milestone & issues |
 | 9 Mar 2026 | Sprint 1 Mid-Sprint Review | Li, Zhu, Hou, Yan, Cao | Core Sprint 1 features (ID1, ID4, ID5, ID12) largely completed; focus shifted to refining booking CRUD and backend–frontend integration; additional work identified for ID8, ID11, ID17 | Hou: implement booking query/update APIs & scooter query API; Yan: improve booking UI & dynamic scooter IDs; Cao: test bug fixes and new features; Zhu: review PRs & ensure integration stability; Li: update wiki & track sprint progress |
-
+| 21 Mar 2026 | Sprint 1 Review | Li, Zhu, Hou, Yan, Cao | Core features largely completed; UI/UX and interaction flow require improvement; product direction clarified as Web (booking) + Mobile (future); focus remains on Web UI optimization; additional refinement tasks aligned with ID5, ID8, ID11, ID12, ID17 | Yan: Refactor UI/UX and booking flow; Hou: Adjust APIs if needed; Cao: Test UI/UX improvements; Zhu: Review and ensure integration stability; Li: Update documentation and track Sprint progress |
 ---
 
 # Sprint 1 – Planning Meeting
 
 * Date: 17 February 2026
 * Time: 15:00 – 16:00
-* Location: Online (Microsoft Teams)
+* Location: Online
 * Meeting Type: Sprint Planning Meeting
 
 ---
@@ -181,7 +181,7 @@ Purpose: Progress review and integration discussion
 
 * Date: 9 March 2026
 * Time: 15:00 – 16:00
-* Location: Online (Microsoft Teams)
+* Location: Online
 * Meeting Type: Sprint 1 Mid-Sprint Review
 
 ---
@@ -317,7 +317,160 @@ Li – Update wiki records and track sprint progress
 
 ## 10. Next Meeting
 
-Date: 16 March 2026  
+Date: 21 March 2026  
 
 Purpose: Review Sprint 1 completion progress and prepare for Sprint 1 acceptance.
 
+---
+
+# Sprint 1 – Review and Refinement Meeting
+
+* Date: 21 March 2026
+* Time: 15:00 – 16:00
+* Location: Online
+* Meeting Type: Sprint 1 Review Meeting
+
+---
+
+## 1. Attendance
+
+* Li (Scrum Master)
+* Zhu (Lead Developer)
+* Hou (Backend Developer)
+* Yan (Frontend Developer)
+* Cao (Testing & Documentation)
+
+All team members were present.
+
+---
+
+## 2. Meeting Objectives
+
+The objectives of this meeting were:
+
+1. Review the current product implementation of Sprint 1
+2. Identify usability and interaction issues
+3. Propose UI/UX improvements
+4. Define final adjustments before Sprint 1 completion
+
+---
+
+## 3. Sprint 1 Review Summary
+
+The team reviewed the current system and confirmed:
+
+- Core functionality (ID1, ID4, ID5, ID12) has been implemented
+- Additional supporting features (ID8, ID11, ID17) are partially completed
+- The system is functional but lacks **UI consistency and smooth interaction flow**
+
+---
+
+## 4. Key Findings
+
+The Scrum Master identified several issues:
+
+- UI design lacks consistency across pages
+- User interaction flow is not intuitive
+- Navigation and feedback mechanisms need improvement
+- Some operations require unnecessary steps
+
+---
+
+## 5. Product Direction Adjustment
+
+The team agreed on an improved product direction:
+
+### Platform Strategy
+
+- **Web Platform**
+  - Focus on product introduction and booking services
+  - Provide a clear and structured booking experience
+
+- **Mobile Platform (future development)**
+  - Focus on quick access and scan-to-ride functionality
+
+For Sprint 1, the focus remains on:
+
+ **Web UI/UX optimization only**
+
+---
+
+## 6. UI/UX Improvement Plan
+
+The Scrum Master has prepared:
+
+- UI structure framework
+- Interaction flow design
+- Initial design documentation
+
+The improvements will focus on:
+
+- Improving layout consistency
+- Optimizing navigation flow
+- Enhancing user feedback
+- Simplifying booking interactions
+
+---
+
+## 7. Task Allocation for Final Improvements
+
+### Frontend (Yan)
+
+- Refactor UI based on new design framework
+- Improve page layout and consistency
+- Optimize booking interaction flow
+
+### Backend (Hou)
+
+- Adjust APIs if required to support improved interaction
+- Ensure data consistency for frontend updates
+
+### Testing (Cao)
+
+- Verify UI/UX improvements
+- Test updated interaction flow
+- Ensure no regression issues
+
+### Lead Developer (Zhu)
+
+- Review integration changes
+- Ensure system stability after UI updates
+- Identify remaining technical issues
+
+### Scrum Master (Li)
+
+- Maintain documentation and design references
+- Track final Sprint 1 progress
+- Ensure alignment with updated product direction
+
+---
+
+## 8. Key Decisions
+
+- UI/UX improvements are required before Sprint 1 completion
+- Product direction is clarified as Web + Mobile (future)
+- Current Sprint focuses on Web platform optimization only
+- Improvements will be implemented within the current Sprint scope
+
+---
+
+## 9. Action Items
+
+| Member | Task |
+|------|------|
+| Yan | Refactor UI and improve interaction flow |
+| Hou | Adjust backend APIs if required |
+| Cao | Test UI/UX improvements |
+| Zhu | Review and merge improvements |
+| Li | Update documentation and track progress |
+
+---
+
+## 10. Next Meeting
+
+Date: 27 March 2026
+
+Purpose:
+- Final Sprint 1 review
+- Confirm completion of improvements
+- Prepare for Sprint 1 submission
