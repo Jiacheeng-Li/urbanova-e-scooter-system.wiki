@@ -468,9 +468,141 @@ The improvements will focus on:
 
 ## 10. Next Meeting
 
-Date: 27 March 2026
+Date: 29 March 2026
 
 Purpose:
 - Final Sprint 1 review
 - Confirm completion of improvements
 - Prepare for Sprint 1 submission
+
+
+# Sprint 2 Planning Meeting Minutes
+
+## Meeting Overview
+
+**Date:** 29 March 2026  
+**Meeting Type:** Sprint 2 Planning  
+**Attendees:** Li, Zhu, Hou, Yan, Cao  
+
+---
+
+## Meeting Objectives
+
+- Review Sprint 1 outcomes  
+- Define Sprint 2 goals and scope  
+- Select backlog items for Sprint 2  
+- Allocate tasks based on team roles  
+- Plan development workflow and priorities  
+
+---
+
+## Sprint 1 Review Summary
+
+The team confirmed that the following core functionalities were successfully completed in Sprint 1:
+
+- ID1 – User accounts and login  
+- ID4 – View hire options and cost  
+- ID5 – Book an e-scooter  
+- ID8 – Booking confirmation display  
+- ID11 – Extend booking  
+- ID12 – Cancel booking  
+- ID17 – Scooter availability list  
+
+The system now supports a complete web-based booking flow with integrated frontend and backend.
+
+---
+
+## Key Decisions
+
+### 1. Sprint 2 Focus
+- Shift from basic functionality to **system enhancement and user experience**
+- Prioritise:
+  - Map-based features (ID18)
+  - Management system (ID16)
+  - Web UI/UX improvement
+  - Mobile prototype development  
+
+---
+
+### 2. Backlog Selection
+Selected backlog items for Sprint 2:
+
+- ID16 – Configure scooter details and costs (management)  
+- ID18 – Map-based scooter display  
+- ID24 – Responsive UI  
+- ID25 – Accessibility  
+
+---
+
+### 3. Additional Features (Extension)
+To improve product value and demo quality:
+
+- Mobile scan-to-ride functionality (simulation)  
+- Mobile map interaction  
+- Web UI/UX redesign  
+- Admin management interface  
+
+---
+
+### 4. Technical Direction
+- Backend will support map data and management logic  
+- Frontend will improve UI and integrate map features  
+- Mobile app will demonstrate instant rental workflow  
+- System integration across web, backend, and mobile is required  
+
+---
+
+### 5. Role Allocation (Roles unchanged, tasks extended)
+
+- **Hou (Backend):** Map API, management logic  
+- **Yan (Mobile Frontend):** Mobile UI and map interaction  
+- **Li (iOS):** Scan-to-ride and iOS compatibility  
+- **Zhu (Web Frontend):** UI optimisation and admin interface  
+- **Cao (Testing & Docs):** Testing, bug tracking, documentation  
+
+---
+
+## Discussion Points
+
+### UI/UX Improvement
+- Current web UI is functional but not intuitive  
+- Need clearer booking flow and better visual hierarchy  
+
+---
+
+### Mobile Development Risk
+- iOS development identified as a potential challenge  
+- Decision: prioritise **demo feasibility over full functionality**  
+
+---
+
+### Map Integration
+- Map feature considered critical for user experience  
+- Must ensure consistency between backend data and frontend/mobile display  
+
+---
+
+### Management System
+- Basic admin functionality required for marking criteria  
+- Focus on essential CRUD operations  
+
+---
+
+## Action Items
+
+- Create Sprint 2 GitHub issues  
+- Begin backend development for map and management APIs  
+- Start mobile project setup (iOS + UI)  
+- Redesign web UI/UX  
+- Implement map-based features  
+- Update wiki with Sprint 2 plan and records  
+
+---
+
+## Next Steps
+
+- Start development immediately after issue creation  
+- Conduct Mid-Sprint Review next week  
+- Prepare demo video before Sprint presentation  
+
+---
