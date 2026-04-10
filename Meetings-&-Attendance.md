@@ -609,7 +609,7 @@ To improve product value and demo quality:
 
 ---
 
-# Sprint 2 Review & Sprint 3 Direction Meeting
+# Sprint 2 Review
 
 * Date: 10 April 2026
 * Time: 15:00 - 16:00
