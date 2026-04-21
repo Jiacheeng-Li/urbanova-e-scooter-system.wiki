@@ -8,7 +8,8 @@
 | 9 Mar 2026 | Sprint 1 Mid-Sprint Review | Li, Zhu, Hou, Yan, Cao | Core Sprint 1 features (ID1, ID4, ID5, ID12) largely completed; focus shifted to refining booking CRUD and backend–frontend integration; additional work identified for ID8, ID11, ID17 | Hou: implement booking query/update APIs & scooter query API; Yan: improve booking UI & dynamic scooter IDs; Cao: test bug fixes and new features; Zhu: review PRs & ensure integration stability; Li: update wiki & track sprint progress |
 | 21 Mar 2026 | Sprint 1 Review | Li, Zhu, Hou, Yan, Cao | Core features largely completed; UI/UX and interaction flow require improvement; product direction clarified as Web (booking) + Mobile (future); focus remains on Web UI optimization; additional refinement tasks aligned with ID5, ID8, ID11, ID12, ID17 | Yan: Refactor UI/UX and booking flow; Hou: Adjust APIs if needed; Cao: Test UI/UX improvements; Zhu: Review and ensure integration stability; Li: Update documentation and track Sprint progress |
 | 29 Mar 2026 | Sprint 2 Planning | Li, Zhu, Hou, Yan, Cao | Sprint 1 core features (ID1, ID4, ID5, ID8, ID11, ID12, ID17) confirmed completed; Sprint 2 focus defined as system enhancement and user experience improvement; prioritised map-based feature (ID18) and management functionality (ID16); mobile development introduced (scan-to-ride + map interaction); web direction updated to UI/UX redesign and admin interface; continued use of feature branch workflow and GitHub-based project management | Hou: implement map API & management logic; Yan: develop mobile UI and map interaction; Li: implement scan-to-ride & iOS compatibility; Zhu: redesign web UI & build admin management interface; Cao: test new features, track bugs & update documentation; Li: create Sprint 2 issues, update wiki and track sprint progress |
-| 10 Apr 2026 | Sprint 2 Review | Li, Zhu, Hou, Yan, Cao | Sprint 2 delivered meaningful progress on admin management, scooter type modelling, map-point APIs, and a mobile prototype with location support; however payment, analytics, discounts, issue handling, and formal quality hardening remain incomplete; Sprint 3 will focus on closing high-value backlog items first, then strengthening quality, with GPS hardware or telemetry integration treated as a stretch extension | Hou: implement payment, analytics, and feedback APIs; Zhu: complete web admin hardening and dashboard flows; Yan: continue mobile integration and map/ride polish; Li: define Sprint 3 scope, hardware telemetry extension, and wiki updates; Cao: expand test coverage and update test evidence for web, admin, and mobile |
+| 13 Apr 2026 | Sprint 3 Planning | Li, Zhu, Hou, Yan, Cao | Sprint 2 outcomes reviewed; Sprint 3 direction confirmed based on teacher feedback and remaining backlog; focus set on admin completion, payment, analytics, issue handling, mobile booking flow, and quality hardening before any stretch extension | Zhu: plan admin UI, issue handling, and dashboard visualisation work; Yan: plan mobile payment, booking, return, and accessibility work; Hou: plan backend payment, GPS, battery, and discount logic; Cao: prepare Sprint 3 testing scope; Li: update wiki and track Sprint 3 issues |
+| 20 Apr 2026 | Sprint 3 Mid-Sprint Review | Li, Zhu, Hou, Yan, Cao | Sprint 3 issue breakdown refined into clearer work packages; team agreed to prioritise assessed backlog items over experimental features; GPS / telemetry interaction retained as an extension only if core functionality remains on schedule | Zhu: continue admin-side delivery and English UI update; Yan: continue mobile workflow and account improvements; Hou: continue backend integration for payment, discount, and device logic; Cao: update test evidence and regression checks; Li: monitor progress and prepare review materials |
 ---
 
 # Sprint 1 – Planning Meeting
@@ -609,21 +610,21 @@ To improve product value and demo quality:
 
 ---
 
-# Sprint 2 Review
+# Sprint 3 Planning Meeting
 
-* Date: 10 April 2026
+* Date: 13 April 2026
 * Time: 15:00 - 16:00
 * Location: Online
-* Meeting Type: Sprint Review / Sprint 3 Direction Meeting
+* Meeting Type: Sprint 3 Planning Meeting
 
 ---
 
 ## 1. Attendance
 
 * Li (Scrum Master)
-* Zhu (Lead Developer)
+* Zhu (Lead Developer / Web Admin)
 * Hou (Backend Developer)
-* Yan (Frontend / Mobile Developer)
+* Yan (Mobile Frontend Developer)
 * Cao (Testing & Documentation)
 
 All team members were present.
@@ -634,176 +635,237 @@ All team members were present.
 
 The objectives of this meeting were:
 
-1. Review the actual delivery status of Sprint 2
-2. Distinguish completed work from partial or unfinished backlog items
-3. Confirm the strategic direction of Sprint 3
-4. Select the remaining high-value backlog items for the next sprint
-5. Align the team on quality, testing, and demonstration priorities
+1. Review the actual outcome of Sprint 2
+2. Translate teacher feedback into Sprint 3 priorities
+3. Select the main Sprint 3 backlog focus
+4. Assign responsibilities for admin, mobile, backend, testing, and coordination work
 
 ---
 
 ## 3. Sprint 2 Review Summary
 
-The team reviewed the current repository, wiki, and implemented features. The conclusion was that Sprint 2 produced substantial technical progress, but not all planned backlog items are fully complete at delivery standard.
+The team confirmed that Sprint 2 produced meaningful system expansion beyond the original Sprint 1 booking flow.
 
-### Work confirmed as delivered in Sprint 2
+### Work confirmed from Sprint 2
 
-- Management-side CRUD foundations for scooters and hire options were implemented
-- Scooter type modelling was introduced to support richer fleet data
-- Public scooter map-point API was added
-- Web admin pages were created for dashboard, scooter management, and hire-option management
-- A mobile frontend prototype was created and connected to authentication, booking, and scooter map-point APIs
-- Mobile location support was added using device GPS permissions
+- admin-side CRUD foundations for scooters and hire options
+- scooter type modelling and richer fleet data
+- scooter map-point API and map display support
+- mobile prototype with booking and map integration
+- improved cross-platform product direction across web, backend, and mobile
 
-### Work assessed as partial or not yet fully hardened
+### Work still incomplete after Sprint 2
 
-- Responsive UI improvements have progressed, but a full cross-device review is still needed
-- Accessibility improvements are not yet systematically evidenced
-- Manager-only frontend access control still needs stronger route guarding and verification
-- Admin and mobile features are not yet covered by updated formal test evidence
-- Some existing web booking issues recorded in earlier test documents still need re-validation
-
----
-
-## 4. Backlog Status After Sprint 2
-
-### Backlog items considered completed or near-complete
-
-- ID1 - Support user accounts and user login
-- ID4 - View hire options and cost
-- ID5 - Book an e-scooter
-- ID8 - Store booking confirmation and display on demand
-- ID10 - Update e-scooter status from available to unavailable
-- ID11 - Option to extend current booking
-- ID12 - Cancel booking
-- ID16 - Configure e-scooter details and costs
-- ID17 - Display scooter availability list
-- ID18 - Display scooter locations on a map
-
-### Backlog items still outstanding or incomplete
-
-- ID2 - Store customer card details
-- ID3 - Security for stored card details
-- ID6 - Simulated payment workflow
-- ID7 - Email booking confirmation
-- ID9 - Staff booking for unregistered users
-- ID13 - User issue / fault feedback
-- ID14 - Prioritise feedback
-- ID15 - View high-priority issues
-- ID19 - Weekly income by rental option
-- ID20 - Combined daily income over a week
-- ID21 - Graphical income view
-- ID22 - Discount logic
-- ID23 - Evidence for simultaneous multi-client usage
-- ID24 - Responsive UI hardening
-- ID25 - Accessibility hardening
+- payment handling and booking completion logic
+- income statistics and dashboard visualisation
+- discount mechanism
+- issue / fault handling workflow
+- formal accessibility hardening
+- updated testing evidence for admin and mobile features
 
 ---
 
-## 5. Sprint 3 Direction
+## 4. Sprint 3 Direction
 
-The team agreed that Sprint 3 must prioritise completion and integration of the highest-value remaining backlog items rather than introducing too many unrelated new features.
+The team agreed that Sprint 3 should focus on assessed backlog completion first, with advanced interaction features treated as supporting extensions.
 
-### Main Sprint 3 direction
+### Main direction
 
-- complete the booking-to-payment-to-management workflow
-- add analytics and reporting required for the management side
-- implement discount handling and issue reporting
-- strengthen testing, permission handling, and demo stability
+- complete management-side features and analytics
+- improve mobile booking, payment, and account flows
+- strengthen backend logic for payment, discount, GPS, battery, and fleet state
+- improve quality through testing, documentation, and accessibility
 
 ### Agreed principle
 
-High-value backlog items must be completed first. Hardware or GPS interaction is valuable, but it should be treated as a stretch extension after the core assessed backlog is secure.
+The team should prioritise high-value backlog items before spending large effort on experimental or presentation-only features.
 
 ---
 
-## 6. Sprint 3 Priority Selection
+## 5. Sprint 3 Responsibility Allocation
 
-### Must-complete items
+### Zhu
 
-- ID6 - Handle card payment for booking (simulated)
-- ID19 - View weekly income for rental options
-- ID20 - View combined daily income over a week duration
-- ID21 - Plot weekly income graphically
-- ID22 - Discount applied for frequent users, students, and senior citizens
-- ID13 - Send short feedback for issues / faults
+- convert admin interface into English
+- optimise admin UI and dashboard
+- implement visualisation and management-side issue handling
+- support backlog items around `ID9`, `ID13`, `ID14`, `ID15`, `ID19`, `ID20`, and `ID21`
 
-### Should-complete items
+### Yan
 
-- ID14 - Prioritise feedback
-- ID15 - View high priority issues
-- ID23 - Support usage by multiple clients simultaneously, with evidence
-- ID25 - Accessibility improvements
+- improve mobile booking, payment, return, and account flows
+- support card binding, account safety, email / status improvements, and accessibility updates
+- support backlog items around `ID2`, `ID3`, `ID6`, `ID7`, `ID8`, `ID11`, `ID12`, `ID13`, and `ID25`
 
-### Quality and integration tasks
+### Hou
 
-- strengthen manager-only route protection on the web frontend
-- add or document a manager test account / seed flow for demos
-- refresh web, admin, and mobile test evidence
-- reduce demo risk by stabilising integration across backend, web, and mobile
+- implement backend support for payment, fault handling, discounts, battery logic, GPS logic, and concurrency-related updates
+- coordinate backend changes required by web admin and mobile updates
+- support backlog items around `ID6`, `ID7`, `ID14`, `ID15`, `ID18`, `ID22`, and `ID23`
 
-### Stretch extension
+### Cao
 
-- GPS hardware or telemetry integration for real-time scooter location updates
+- continue testing and documentation work
+- update test cases and collect Sprint 3 evidence
 
-The team agreed this extension is useful for demo impact, but only after the assessed backlog work is under control.
+### Li
 
----
-
-## 7. Role Allocation for Sprint 3
-
-Li (Scrum Master / Integration)
-- update Sprint 3 documentation and wiki
-- track Sprint 3 scope and backlog progress
-- coordinate telemetry / hardware extension direction
-
-Hou (Backend)
-- implement payment workflow
-- implement analytics / reporting APIs
-- implement issue feedback APIs
-- support discount logic and permission hardening
-
-Zhu (Web Frontend)
-- complete admin-side user flows
-- implement analytics dashboards and charts
-- improve role-protected navigation and web integration quality
-
-Yan (Mobile Frontend)
-- continue mobile map and booking integration
-- improve ride flow and mobile UX
-- support telemetry / GPS-based interaction if time allows
-
-Cao (Testing & Documentation)
-- update test cases for admin, map, and mobile features
-- verify regressions in booking and login flows
-- prepare test evidence and bug tracking for Sprint 3 review
+- act as Scrum Master
+- track progress and dependencies
+- update wiki and issue planning
 
 ---
 
-## 8. Key Decisions
+## 6. Initial Sprint 3 Priorities
 
-The team agreed on the following decisions:
+The team agreed to prioritise the following areas:
 
-1. Sprint 3 will focus on backlog completion and system hardening, not uncontrolled scope expansion.
-2. Payment, analytics, discount logic, and issue feedback are the main delivery targets.
-3. Web admin, backend, and mobile must be presented as one integrated product.
-4. GPS hardware or telemetry will be included only as a controlled extension if the main backlog remains on track.
+- payment and booking completion
+- admin analytics and data visualisation
+- issue / fault reporting and prioritisation
+- discount and backend user mechanism
+- accessibility, integration stability, and test coverage
 
----
-
-## 9. Action Items
-
-Li - Create Sprint 3 wiki plan and track Sprint 3 issues
-Hou - Design payment, reporting, discount, and feedback APIs
-Zhu - Review and complete web admin routes and dashboard implementation
-Yan - Continue mobile map / ride integration and review GPS-related demo options
-Cao - Update test documents and prepare Sprint 3 validation checklist
+The team also agreed that GPS or hardware-style interaction can be explored, but only after core backlog delivery is progressing steadily.
 
 ---
 
-## 10. Next Meeting
+## 7. Action Items
 
-Date: 17 April 2026
+Li - Create and organise Sprint 3 issue structure
+Zhu - Prepare admin-side issue and dashboard breakdown
+Yan - Prepare mobile-side booking and account improvement breakdown
+Hou - Define backend support scope for payment, GPS, and discount logic
+Cao - Prepare Sprint 3 test checklist and document coverage targets
+
+---
+
+## 8. Next Meeting
+
+Date: 20 April 2026
 Purpose: Sprint 3 Mid-Sprint Review
+
+---
+
+# Sprint 3 Mid-Sprint Review Meeting
+
+* Date: 20 April 2026
+* Time: 15:00 - 16:00
+* Location: Online
+* Meeting Type: Sprint 3 Mid-Sprint Review
+
+---
+
+## 1. Attendance
+
+* Li (Scrum Master)
+* Zhu (Lead Developer / Web Admin)
+* Hou (Backend Developer)
+* Yan (Mobile Frontend Developer)
+* Cao (Testing & Documentation)
+
+All team members were present.
+
+---
+
+## 2. Meeting Objectives
+
+The objectives of this meeting were:
+
+1. Review Sprint 3 progress after task decomposition
+2. Check whether the team is still aligned with backlog priorities
+3. Identify risks caused by over-scoping or integration dependencies
+4. Refine the remaining Sprint 3 work into clearer deliverable packages
+
+---
+
+## 3. Progress Review
+
+The team reviewed the Sprint 3 issue planning and confirmed that work had been broken down more clearly across admin, mobile, backend, testing, and coordination.
+
+### Current progress
+
+- Sprint 3 work is now organised by clearer responsibility areas
+- admin-side and mobile-side tasks have been separated instead of being mixed into one large scope
+- backend support work has been aligned with both client-facing and management-facing updates
+- testing and documentation work has been kept active as a parallel stream rather than postponed
+
+---
+
+## 4. Main Discussion Points
+
+### Scope control
+
+The team recognised that Sprint 3 contains many attractive extension ideas, including live GPS interaction, telemetry, richer visuals, and more realistic business rules.
+
+The agreed decision was:
+
+- assessed backlog items must come first
+- stretch features should only continue if core work remains on schedule
+
+### Admin vs mobile balance
+
+There was discussion about whether effort should focus more on web admin or on mobile interaction.
+
+The team agreed to keep both directions, but with clearer roles:
+
+- admin side focuses on management completion and visualisation
+- mobile side focuses on booking, return, payment, and usability
+- backend provides shared logic and integration support
+
+### Teacher feedback alignment
+
+The team reviewed teacher expectations and agreed to pay closer attention to:
+
+- clearer management-side functionality
+- more realistic booking and payment flow
+- issue handling and fault classification
+- stronger testing evidence
+
+---
+
+## 5. Refined Sprint 3 Priorities
+
+After discussion, the team confirmed the following practical order of priority:
+
+1. payment, booking completion, and backend support
+2. admin analytics, English UI, and issue handling
+3. mobile booking, return, account, and accessibility improvements
+4. testing, documentation, and regression verification
+5. GPS / telemetry extension only if time allows
+
+---
+
+## 6. Risk Review
+
+The team identified the following risks:
+
+- backend changes may block both admin and mobile integration
+- too many UI improvements may consume time without delivering backlog marks
+- GPS or hardware simulation may become a distraction from assessed work
+
+Mitigation agreed:
+
+- keep issues smaller and more trackable
+- prioritise backlog-linked features first
+- treat telemetry and richer visual effects as optional extension work
+
+---
+
+## 7. Action Items
+
+Li - Continue Sprint tracking and prepare next review materials
+Zhu - Continue admin English UI, data visualisation, and issue-management work
+Yan - Continue mobile booking, payment, return, and account-related work
+Hou - Continue backend payment, discount, GPS, battery, and concurrency logic support
+Cao - Update test progress, regression tracking, and Sprint 3 documentation evidence
+
+---
+
+## 8. Next Steps
+
+- Continue Sprint 3 implementation based on refined issue scope
+- Keep backlog completion as the main decision criterion
+- Review extension feasibility only after core functionality is stable
 
 ---
