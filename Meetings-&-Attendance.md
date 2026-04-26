@@ -10,6 +10,7 @@
 | 29 Mar 2026 | Sprint 2 Planning | Li, Zhu, Hou, Yan, Cao | Sprint 1 core features (ID1, ID4, ID5, ID8, ID11, ID12, ID17) confirmed completed; Sprint 2 focus defined as system enhancement and user experience improvement; prioritised map-based feature (ID18) and management functionality (ID16); mobile development introduced (scan-to-ride + map interaction); web direction updated to UI/UX redesign and admin interface; continued use of feature branch workflow and GitHub-based project management | Hou: implement map API & management logic; Yan: develop mobile UI and map interaction; Li: implement scan-to-ride & iOS compatibility; Zhu: redesign web UI & build admin management interface; Cao: test new features, track bugs & update documentation; Li: create Sprint 2 issues, update wiki and track sprint progress |
 | 13 Apr 2026 | Sprint 3 Planning | Li, Zhu, Hou, Yan, Cao | Sprint 2 outcomes reviewed; Sprint 3 direction confirmed based on teacher feedback and remaining backlog; focus set on admin completion, payment, analytics, issue handling, mobile booking flow, and quality hardening before any stretch extension | Zhu: plan admin UI, issue handling, and dashboard visualisation work; Yan: plan mobile payment, booking, return, and accessibility work; Hou: plan backend payment, GPS, battery, and discount logic; Cao: prepare Sprint 3 testing scope; Li: update wiki and track Sprint 3 issues |
 | 20 Apr 2026 | Sprint 3 Mid-Sprint Review | Li, Zhu, Hou, Yan, Cao | Sprint 3 issue breakdown refined into clearer work packages; team agreed to prioritise assessed backlog items over experimental features; GPS / telemetry interaction retained as an extension only if core functionality remains on schedule | Zhu: continue admin-side delivery and English UI update; Yan: continue mobile workflow and account improvements; Hou: continue backend integration for payment, discount, and device logic; Cao: update test evidence and regression checks; Li: monitor progress and prepare review materials |
+| 26 Apr 2026 | Sprint 3 Review & Sprint 4 Planning | Li, Zhu, Hou, Yan, Cao | Sprint 3 reviewed; key unfinished items identified; main conflict confirmed as insufficient frontend-backend communication; Sprint 4 will prioritise unfinished integration work including GPS, battery, QR-code flow, and issue reporting | Hou: publish backend contracts and complete shared APIs first; Yan: complete mobile integration after backend contract confirmation; Zhu: complete admin integration and management-side views; Cao: verify end-to-end flows; Li: organise more frequent syncs and update wiki |
 ---
 
 # Sprint 1 – Planning Meeting
@@ -867,5 +868,148 @@ Cao - Update test progress, regression tracking, and Sprint 3 documentation evid
 - Continue Sprint 3 implementation based on refined issue scope
 - Keep backlog completion as the main decision criterion
 - Review extension feasibility only after core functionality is stable
+
+---
+
+# Sprint 3 Review and Sprint 4 Planning Meeting
+
+* Date: 26 April 2026
+* Time: 15:00 - 16:00
+* Location: Online
+* Meeting Type: Sprint 3 Review & Sprint 4 Planning
+
+---
+
+## 1. Attendance
+
+* Li (Scrum Master)
+* Zhu (Lead Developer / Web Admin)
+* Hou (Backend Developer)
+* Yan (Mobile Frontend Developer)
+* Cao (Testing & Documentation)
+
+All team members were present.
+
+---
+
+## 2. Meeting Objectives
+
+The objectives of this meeting were:
+
+1. Review Sprint 3 progress and unfinished items
+2. Identify the causes of delayed integration work
+3. Clarify the remaining collaboration work between frontend and backend
+4. Define Sprint 4 priorities, order of implementation, and role allocation
+
+---
+
+## 3. Sprint 3 Review
+
+The team confirmed that Sprint 3 made visible progress on admin expansion, mobile-side feature planning, and backend support work, but several planned functions remain incomplete or not fully integrated.
+
+### Main unfinished items
+
+- GPS positioning and real-time location update flow
+- battery status logic and battery display
+- QR-code scan and unlock workflow
+- issue / fault reporting and management handling
+- some payment-related and booking-status-related integration
+- remaining frontend-backend field alignment for shared features
+
+The team agreed that these are not isolated tasks. Most of them require coordinated work across backend, mobile, admin web, and testing.
+
+---
+
+## 4. Conflict Identified
+
+The main conflict identified in this meeting was insufficient communication between frontend and backend developers.
+
+The team concluded that:
+
+- communication was not frequent enough for dependent tasks
+- some features were discussed in previous meetings but not followed through with a clear implementation sequence
+- the team did not always confirm which side should start first and which side should follow
+- as a result, some work was left pending because each side waited for the other side or did not know the latest update
+
+This problem was especially visible in GPS, battery, and QR-code related work.
+
+---
+
+## 5. Team Decision
+
+The team agreed that Sprint 4 must prioritise completion of the remaining unfinished work rather than adding new ideas.
+
+The team also agreed on a clearer collaboration rule for shared functions:
+
+1. backend must define the API contract and fields first
+2. mobile and admin frontend must implement based on the confirmed contract
+3. any request / response field changes must be communicated immediately before merge
+4. more frequent short sync discussions must be held during Sprint 4
+
+---
+
+## 6. Sprint 4 Priorities
+
+The following unfinished work was confirmed as the main Sprint 4 focus:
+
+- GPS positioning and telemetry update flow
+- battery monitoring and battery-related display
+- QR-code scan and unlock interaction
+- issue / fault reporting and management workflow
+- remaining payment and booking integration issues
+- frontend-backend collaboration gaps that blocked Sprint 3 completion
+
+The team also noted that issue reporting and GPS-related work should be treated as required completion work for the next sprint rather than optional extension work.
+
+---
+
+## 7. Agreed Implementation Order
+
+For shared device-related and reporting-related functions, the team agreed on the following order:
+
+1. Hou completes backend API definitions and core logic first
+2. Yan implements the mobile-side interaction and data submission
+3. Zhu completes the admin-side display, monitoring, and management workflow
+4. Cao verifies the full end-to-end scenario and records test evidence
+5. Li tracks blockers and ensures dependencies are discussed early
+
+This order applies especially to:
+
+- GPS and battery update features
+- QR-code unlock flow
+- fault reporting and management handling
+
+---
+
+## 8. Action Items
+
+Li
+- create and track Sprint 4 tasks
+- organise more frequent progress checks
+- update wiki and sprint records
+
+Hou
+- finalise backend support for GPS, battery, QR-related workflow, and issue reporting
+- provide clear request / response definitions before frontend integration
+
+Yan
+- complete mobile-side GPS, QR, booking, return, and payment-related integration
+- align mobile pages with confirmed backend fields
+
+Zhu
+- complete admin-side issue handling, English UI consistency, and management display
+- integrate admin pages with confirmed backend contract
+
+Cao
+- verify end-to-end scenarios across backend, admin web, and mobile
+- document unresolved bugs and test evidence
+
+---
+
+## 9. Next Steps
+
+- Begin Sprint 4 immediately with unfinished Sprint 3 work as the main priority
+- Keep communication more frequent for any feature that depends on both frontend and backend
+- Review progress again after the first stage of backend-mobile-admin integration is completed
 
 ---
