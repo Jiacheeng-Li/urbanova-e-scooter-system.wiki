@@ -11,6 +11,7 @@
 | 13 Apr 2026 | Sprint 2 Review & Sprint 3 Planning | Li, Zhu, Hou, Yan, Cao | Sprint 2 outcomes reviewed; Sprint 3 direction confirmed based on teacher feedback and remaining backlog; focus set on admin completion, payment, analytics, issue handling, mobile booking flow, and quality hardening before any stretch extension | Zhu: plan admin UI, issue handling, and dashboard visualisation work; Yan: plan mobile payment, booking, return, and accessibility work; Hou: plan backend payment, GPS, battery, and discount logic; Cao: prepare Sprint 3 testing scope; Li: update wiki and track Sprint 3 issues |
 | 20 Apr 2026 | Sprint 3 Mid-Sprint Review | Li, Zhu, Hou, Yan, Cao | Sprint 3 issue breakdown refined into clearer work packages; team agreed to prioritise assessed backlog items over experimental features; GPS / telemetry interaction retained as an extension only if core functionality remains on schedule | Zhu: continue admin-side delivery and English UI update; Yan: continue mobile workflow and account improvements; Hou: continue backend integration for payment, discount, and device logic; Cao: update test evidence and regression checks; Li: monitor progress and prepare review materials |
 | 26 Apr 2026 | Sprint 3 Review & Sprint 4 Planning | Li, Zhu, Hou, Yan, Cao | Sprint 3 reviewed; key unfinished items identified; main conflict confirmed as insufficient frontend-backend communication; Sprint 4 will prioritise unfinished integration work including GPS, battery, QR-code flow, and issue reporting | Hou: publish backend contracts and complete shared APIs first; Yan: complete mobile integration after backend contract confirmation; Zhu: complete admin integration and management-side views; Cao: verify end-to-end flows; Li: organise more frequent syncs and update wiki |
+| 9 May 2026 | Sprint 4 Review | Li, Zhu, Hou, Yan, Cao | Sprint 4 reviewed; all planned functional work confirmed completed; remaining work reduced to release, packaging, publishing, and final delivery preparation | Zhu: complete packaging and publishing steps; Cao: finish final verification evidence; Li: align wiki and final records; all members: support release readiness |
 ---
 
 # Sprint 1 – Planning Meeting
@@ -1011,5 +1012,120 @@ Cao
 - Begin Sprint 4 immediately with unfinished Sprint 3 work as the main priority
 - Keep communication more frequent for any feature that depends on both frontend and backend
 - Review progress again after the first stage of backend-mobile-admin integration is completed
+
+---
+
+# Sprint 4 Review Meeting
+
+* Date: 9 May 2026
+* Time: 15:00 - 16:00
+* Location: Online
+* Meeting Type: Sprint 4 Review
+
+---
+
+## 1. Attendance
+
+* Li (Scrum Master)
+* Zhu (Lead Developer / Web Admin)
+* Hou (Backend Developer)
+* Yan (Mobile Frontend Developer)
+* Cao (Testing & Documentation)
+
+All team members were present.
+
+---
+
+## 2. Meeting Objectives
+
+The objectives of this meeting were:
+
+1. Review Sprint 4 completion status
+2. Confirm whether the remaining Sprint 3 integration gaps were resolved
+3. Identify any unfinished work before final delivery
+4. Align final tasks around release and publishing
+
+---
+
+## 3. Sprint 4 Review Summary
+
+The team reviewed the Sprint 4 outcomes and confirmed that the planned functional work had been completed.
+
+The completed areas discussed in the meeting included:
+
+- GPS-related feature completion
+- battery-related feature completion
+- QR-code workflow completion
+- issue / fault reporting workflow completion
+- remaining frontend-backend integration alignment
+
+The team agreed that the project has moved beyond the main implementation phase.
+
+---
+
+## 4. Final Status After Review
+
+After review, the team concluded that:
+
+- all planned functional work is now implemented
+- the main remaining tasks are release-related rather than feature-related
+- packaging, publishing, and final delivery preparation now become the priority
+
+No major backlog feature was left open after this review.
+
+---
+
+## 5. Remaining Work
+
+The remaining work identified in this meeting was:
+
+- software packaging
+- publishing / release-related operation
+- final verification evidence and documentation alignment
+- final readiness checks for presentation and submission
+
+---
+
+## 6. Team Decision
+
+The team agreed not to open new feature scope after this review.
+
+The final stage should focus on:
+
+1. packaging and publishing
+2. final testing and evidence collection
+3. documentation consistency
+4. delivery readiness
+
+---
+
+## 7. Action Items
+
+Li
+- align wiki records and final sprint documentation
+- track final release-related tasks
+
+Zhu
+- complete software packaging and publishing-related operation
+- support final web/admin polish if needed
+
+Hou
+- support release verification for backend services
+- help confirm final deployment and runtime consistency
+
+Yan
+- assist with final mobile-side verification and presentation readiness
+
+Cao
+- complete final test evidence collection
+- confirm documentation consistency with implemented features
+
+---
+
+## 8. Next Steps
+
+- finish packaging and publishing work
+- complete final system verification
+- ensure the wiki and supporting documents reflect the final implemented state
 
 ---
